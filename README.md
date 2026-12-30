@@ -1,5 +1,15 @@
 # SDC Agents Demo
 
+> **Retired.** This repository is archived and receives no further updates or fixes. It shows an early way of working:
+> it fills records from schemas prepared in advance, and builds no model of its own.
+>
+> - **To model data you already have,** use [SDC Agents](https://github.com/SemanticDataCharter/SDC_Agents) (`pip install sdc-agents`). It reads your
+>   databases and files, finds published components that match, and builds the model with you.
+> - **To see complete applications built on published models,** run [CordovaOS](https://github.com/Axius-SDC/CordovaOS), the [FAIR Data Demo](https://github.com/SemanticDataCharter/FAIR_Data_Demo)
+>   or the [Halvorsen Demo](https://github.com/SemanticDataCharter/HalvorsenDemo).
+>
+> The demo still runs with the versions pinned in `requirements.txt`, sdc-agents 4.11.0 and sdcvalidator 4.7.1.
+
 **From raw data to a validated, reasoned knowledge graph in 5 minutes.**
 
 This demo walks you through the [SDC Agents](https://pypi.org/project/sdc-agents/) and [sdcvalidator](https://pypi.org/project/sdcvalidator/) pipeline: introspect a data source (CSV or SQL), map columns to SDC4 schema components, generate XML instances, validate them, and load RDF triples into GraphDB with OWL 2 RL reasoning.
@@ -159,7 +169,7 @@ SDC_Agents_Demo/
 
 **sdcvalidator not installed**:
 ```bash
-pip install sdcvalidator>=4.2.0
+pip install sdcvalidator==4.7.1
 ```
 
 **GraphDB not reachable**:
